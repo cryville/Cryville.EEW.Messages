@@ -1,0 +1,300 @@
+{
+	"Culture": "ja-JP",
+	"Strings": {
+		"Parentheses": "({0})"
+	},
+	"StringSets": {
+		"HypocenterDepthName": {
+			"Strings": {
+				"": "震源の深さ",
+				"Wide": "深さ"
+			}
+		},
+		"IntensityCSISName": {
+			"Strings": {
+				"": "中国震度階級震度",
+				"Wide": "CSIS震度",
+				"Medium": "震度"
+			}
+		},
+		"IntensityCWAName": {
+			"Strings": {
+				"": "中央気象署震度階級震度",
+				"Wide": "CWA震度",
+				"Medium": "震度"
+			}
+		},
+		"IntensityJMAName": {
+			"Strings": {
+				"": "気象庁震度階級震度",
+				"Wide": "JMA震度",
+				"Medium": "震度"
+			}
+		},
+		"IntensityJMALPGMName": {
+			"Strings": {
+				"": "気象庁長周期地震動階級",
+				"Wide": "JMA長\u2060周\u2060期地\u2060震\u2060動階\u2060級",
+				"Medium": "長\u2060周\u2060期地\u2060震\u2060動階\u2060級"
+			}
+		},
+		"IntensityMMIName": {
+			"Strings": {
+				"": "改正メリカリ震度階震度",
+				"Wide": "MMI震度",
+				"Medium": "震度"
+			}
+		},
+		"IntensitySubdivided": {
+			"StringSets": {
+				"": {
+					"Strings": {
+						"CharacterOffset": "０",
+						"Lower": "{0}弱",
+						"Upper": "{0}強"
+					}
+				},
+				"Wide": {
+					"Strings": {
+						"CharacterOffset": "0",
+						"Lower": "{0}弱",
+						"Upper": "{0}強"
+					}
+				},
+				"Narrow": {
+					"Strings": {
+						"CharacterOffset": "0",
+						"Lower": "{0}-",
+						"Upper": "{0}+"
+					}
+				},
+				"Tiny": {
+					"Strings": {
+						"CharacterOffset": "0",
+						"Lower": "{0}˗",
+						"Upper": "{0}˖"
+					}
+				}
+			}
+		},
+		"IntensityCWADefaultAffix": {
+			"Strings": {
+				"": "{0}級",
+				"Narrow": "{0}"
+			}
+		},
+		"IntervalGE": {
+			"Strings": {
+				"": "{0} 以上",
+				"Wide": "≥{0}"
+			}
+		},
+		"IntervalGT": {
+			"Strings": {
+				"": "{0} より大きい",
+				"Wide": ">{0}"
+			}
+		},
+		"IntervalLE": {
+			"Strings": {
+				"": "{0} 以下",
+				"Wide": "≤{0}"
+			}
+		},
+		"IntervalLT": {
+			"Strings": {
+				"": "{0} より小さい",
+				"Wide": "<{0}"
+			}
+		},
+		"MagnitudeName": {
+			"StringSets": {
+				"": {
+					"Strings": {
+						"": "マグニチュード",
+						"Wide": "M"
+					}
+				},
+				"Magnitude:BodyWave": {
+					"Strings": {
+						"": "実体波マグニチュード",
+						"Wide": "mB"
+					}
+				},
+				"Magnitude:Duration": {
+					"Strings": {
+						"": "継続時間マグニチュード",
+						"Wide": "Md"
+					}
+				},
+				"Magnitude:JMA": {
+					"Strings": {
+						"": "気象庁マグニチュード",
+						"Wide": "MJMA",
+						"Medium": "Mj"
+					}
+				},
+				"Magnitude:Local": {
+					"Strings": {
+						"": "ローカル・マグニチュード",
+						"Wide": "ML"
+					}
+				},
+				"Magnitude:Mantle": {
+					"Strings": {
+						"": "マントル・マグニチュード",
+						"Wide": "Mm"
+					}
+				},
+				"Magnitude:Moment": {
+					"Strings": {
+						"": "モーメント・マグニチュード",
+						"Wide": "Mw"
+					}
+				},
+				"Magnitude:Richter": {
+					"Strings": {
+						"": "リヒター・マグニチュード",
+						"Wide": "ML"
+					}
+				},
+				"Magnitude:SurfaceWave": {
+					"Strings": {
+						"": "表面波マグニチュード",
+						"Wide": "Ms"
+					}
+				}
+			}
+		},
+		"PolarityName": {
+			"Strings": {
+				"": "極性"
+			}
+		},
+		"PolarityValuePull": {
+			"Strings": {
+				"": "引き"
+			}
+		},
+		"PolarityValueNone": {
+			"Strings": {
+				"": "無し"
+			}
+		},
+		"PolarityValuePush": {
+			"Strings": {
+				"": "押し"
+			}
+		},
+		"ReportName": {
+			"StringSets": {
+				"": {
+					"Strings": {
+						"": "報告"
+					}
+				},
+				"Report:Estimation": {
+					"Strings": {
+						"": "推測報告",
+						"Wide": "推測"
+					}
+				},
+				"Report:Forecast": {
+					"Strings": {
+						"": "予測報告",
+						"Wide": "予測"
+					}
+				},
+				"Report:Observation": {
+					"Strings": {
+						"": "観測報告",
+						"Wide": "観測"
+					}
+				}
+			}
+		},
+		"SeismicWavePeriodName": {
+			"Strings": {
+				"": "地震波周期",
+				"Wide": "波周期",
+				"Medium": "周期"
+			}
+		},
+		"SvaName": {
+			"Strings": {
+				"": "絶対速度応答スペクトル",
+				"Wide": "Sva"
+			}
+		},
+		"TideName": {
+			"StringSets": {
+				"": {
+					"Strings": {
+						"": "潮"
+					}
+				},
+				"Tide:High": {
+					"Strings": {
+						"": "満潮"
+					}
+				}
+			}
+		},
+		"TimeName": {
+			"Strings": {
+				"": "時間",
+				"Medium": ""
+			}
+		},
+		"TimeValuePast": {
+			"Strings": {
+				"": "既に発生"
+			}
+		},
+		"TimeValuePresent": {
+			"Strings": {
+				"": "発生中"
+			}
+		},
+		"TimeValueFuture": {
+			"Strings": {
+				"": "未だに発生"
+			}
+		},
+		"TimeValueUnknown": {
+			"Strings": {
+				"": "時間不明"
+			}
+		},
+		"TsunamiArrivalName": {
+			"Strings": {
+				"": "津波到達",
+				"Medium": "到達"
+			}
+		},
+		"TsunamiHeightName": {
+			"Strings": {
+				"": "津波の高さ",
+				"Medium": "高さ"
+			}
+		},
+		"Uncertainty": {
+			"Strings": {
+				"": "{0}（誤差 {1}）",
+				"Wide": "{0}±{1}"
+			}
+		},
+		"UncertaintyLU": {
+			"Strings": {
+				"": "{0}（下方誤差 {1}、上方誤差 {2}）",
+				"Wide": "{0}(-{1}/+{2})"
+			}
+		},
+		"Unknown": {
+			"Strings": {
+				"": "不明",
+				"Narrow": "?"
+			}
+		}
+	}
+}
