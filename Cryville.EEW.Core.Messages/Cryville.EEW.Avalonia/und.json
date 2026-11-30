@@ -109,11 +109,13 @@
 		"SettingsFeatures": "Features",
 		"SettingsFeaturesBuildersEmpty": "No features available. Please import extensions with features of this type.",
 		"SettingsFeaturesBuildersEmptyAutomatic": "No features to configure manually.",
+		"SettingsFeaturesComponentObsolete": "This component has been deprecated and may not work as intended.",
 		"SettingsFeaturesComponentPropertiesEmpty": "This feature has no additional settings",
 		"SettingsFeaturesComponentsEmpty": "No features configured\nTap the plus button on the lower right to add",
 		"SettingsFeaturesFeature": "Feature",
 		"SettingsFeaturesName": "Remarks",
 		"SettingsInformation": "Information",
+		"SettingsInformationOngoingEventDisplayMode": "Ongoing event display mode",
 		"SettingsInformationUseSourceLanguage": "Use source language",
 		"SettingsMap": "Map",
 		"SettingsMapClearCache": "Clear map tile cache",
@@ -121,6 +123,7 @@
 		"SettingsMapIsHillshadeLayerEnabled": "Hillshade",
 		"SettingsMapIsMapTileAutoDarkEnabled": "Auto dark tiles (experimental)",
 		"SettingsMapIsMapTweeningEnabled": "Smooth viewport panning",
+		"SettingsMapRenderingFpsReduction": "Reduce rendering FPS",
 		"SettingsMapTileSource": "Tile source",
 		"SettingsSound": "Sound",
 		"SettingsSystem": "System",
@@ -154,6 +157,13 @@
 			"Strings": {
 				"ArcGIS": "Default (ArcGIS)",
 				"FANStudio": "Backup (FAN Studio)"
+			}
+		},
+		"OngoingEventDisplayMode": {
+			"Strings": {
+				"Cycle": "Cycle",
+				"CycleWithOverview": "Cycle + Overview",
+				"Overview": "Overview"
 			}
 		}
 	}

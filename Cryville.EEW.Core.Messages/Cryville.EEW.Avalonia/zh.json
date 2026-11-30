@@ -109,11 +109,13 @@
 		"SettingsFeatures": "功能",
 		"SettingsFeaturesBuildersEmpty": "没有找到任何功能。请导入带有此类功能的扩展。",
 		"SettingsFeaturesBuildersEmptyAutomatic": "没有需要手动配置的功能。",
+		"SettingsFeaturesComponentObsolete": "该组件已过时，可能无法正确运作。",
 		"SettingsFeaturesComponentPropertiesEmpty": "此功能没有额外的设置",
 		"SettingsFeaturesComponentsEmpty": "未配置任何功能\n点击右下角的加号按钮添加",
 		"SettingsFeaturesFeature": "功能",
 		"SettingsFeaturesName": "备注名",
 		"SettingsInformation": "信息",
+		"SettingsInformationOngoingEventDisplayMode": "生效中事件显示模式",
 		"SettingsInformationUseSourceLanguage": "使用事件源语言",
 		"SettingsMap": "地图",
 		"SettingsMapClearCache": "清除地图图块缓存",
@@ -121,6 +123,7 @@
 		"SettingsMapIsHillshadeLayerEnabled": "山体阴影",
 		"SettingsMapIsMapTileAutoDarkEnabled": "自动暗色图块（实验性）",
 		"SettingsMapIsMapTweeningEnabled": "平滑视图移动",
+		"SettingsMapRenderingFpsReduction": "降低渲染帧数",
 		"SettingsMapTileSource": "图块源",
 		"SettingsSound": "声音",
 		"SettingsSystem": "系统",
@@ -154,6 +157,13 @@
 			"Strings": {
 				"ArcGIS": "默认（ArcGIS）",
 				"FANStudio": "备用（FAN Studio）"
+			}
+		},
+		"OngoingEventDisplayMode": {
+			"Strings": {
+				"Cycle": "循环",
+				"CycleWithOverview": "循环 + 总览",
+				"Overview": "总览"
 			}
 		}
 	}
