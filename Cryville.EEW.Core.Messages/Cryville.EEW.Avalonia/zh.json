@@ -115,6 +115,8 @@
 		"SettingsFeaturesFeature": "功能",
 		"SettingsFeaturesName": "备注名",
 		"SettingsInformation": "信息",
+		"SettingsInformationFocusToAnnounced": "聚焦到播报",
+		"SettingsInformationIdleDisplayMode": "空闲时显示模式",
 		"SettingsInformationOngoingEventDisplayMode": "生效中事件显示模式",
 		"SettingsInformationUseSourceLanguage": "使用事件源语言",
 		"SettingsMap": "地图",
@@ -153,10 +155,18 @@
 				"MinimizeToSystemTray": "最小化到系统托盘"
 			}
 		},
+		"IdleDisplayMode": {
+			"Strings": {
+				"Latest": "最新事件",
+				"Overview": "总览"
+			}
+		},
 		"MapTileSource": {
 			"Strings": {
 				"ArcGIS": "默认（ArcGIS）",
-				"FANStudio": "备用（FAN Studio）"
+				"FANStudio": "备用（FAN Studio）",
+				"JianProjectMain": "Jian Project（主站）",
+				"JianProjectBackup": "Jian Project（备站）"
 			}
 		},
 		"OngoingEventDisplayMode": {

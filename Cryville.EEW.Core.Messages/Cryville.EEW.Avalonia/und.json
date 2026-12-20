@@ -115,6 +115,8 @@
 		"SettingsFeaturesFeature": "Feature",
 		"SettingsFeaturesName": "Remarks",
 		"SettingsInformation": "Information",
+		"SettingsInformationFocusToAnnounced": "Focus to announced",
+		"SettingsInformationIdleDisplayMode": "Idle display mode",
 		"SettingsInformationOngoingEventDisplayMode": "Ongoing event display mode",
 		"SettingsInformationUseSourceLanguage": "Use source language",
 		"SettingsMap": "Map",
@@ -153,10 +155,18 @@
 				"MinimizeToSystemTray": "Minimize to system tray"
 			}
 		},
+		"IdleDisplayMode": {
+			"Strings": {
+				"Latest": "Latest event",
+				"Overview": "Overview"
+			}
+		},
 		"MapTileSource": {
 			"Strings": {
 				"ArcGIS": "Default (ArcGIS)",
-				"FANStudio": "Backup (FAN Studio)"
+				"FANStudio": "Backup (FAN Studio)",
+				"JianProjectMain": "Jian Project (Main)",
+				"JianProjectBackup": "Jian Project (Backup)"
 			}
 		},
 		"OngoingEventDisplayMode": {
